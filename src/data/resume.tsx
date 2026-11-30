@@ -7,21 +7,39 @@ export const DATA = {
     url: 'https://vesharma.dev',
     location: 'Vancouver, British Columbia',
     locationLink: 'https://www.google.com/maps/place/vancouver',
-    description: 'Technical Leader. Founder. Dev. Speaker. Community Builder.',
-    summary: `As co-founder & CTO of Adauris, he built a B2B SaaS platform from the ground up, securing over $2M in total funding and scaling to
+    description: 'Technical Leader, Applied AI & Agentic Security, Founder, Speaker, Community Builder',
+    summary: `As co-founder & CTO of Adauris (acquired), he built a B2B SaaS platform from the ground up, securing over $2M in total funding and scaling to
     serve millions of end-users/listeners. 
      \n\n All IN AI listed his last startup, Adauris, as [one of the top 100 A.I. startups in Canada](https://www.linkedin.com/posts/varun-d-sharma_incredibly-excited-to-meet-some-top-ai-minds-activity-7237554608967929856-RuFe/). 
 
     \n\nHis experience spans cloud architecture, full stack development, applied A.I., and
     leading high-performing teams.\nAll while navigating the competitive startup landscape with proven success,
     including acceptance into prestigious accelerator programs & being venture backed like [Morgan Stanley (and being listed on the NASDAQ in times Square!🤩)](https://www.linkedin.com/posts/varun-d-sharma_tech-startups-morganstanley-activity-7162874074875056129-sqEm/), Google for Startups, and The XX - all with 1% acceptance rates. 
-    \n\nVe continues to be an ecosystem voice for developers & technical founders in groups such as Microsoft, Google Developer Groups, Vancouver.dev, the League of Innovators, and other organizations speaking on topics around A.I, Dev Tools, Cloud Infrastructure, and technical entrepreneurship around North America. 
 \n\nAfter Adauris, Ve went on to be the Head of Engineering at [YGG - Yield Guild Games](https://yieldguild.io), the first & largest Web3 crypto Gaming DAO in the world that has built a ~$70M USD Treasury. 
 
-\n\nToday, Ve is a Solution Engineer at Microsoft on the Cloud & AI team, where he manages 200+ enterprise accounts across Canada, founded a national GitHub Copilot developer community movement called GitHub Dev Club and later re-branded to [GitHub Copilot Dev Days Canada across 8+ major cities in Canada](https://luma.com/github-copilot-dev-days-canada) 🍁, and helping drive adoption of GitHub Copilot and Agentic DevOps at scale across Canada's enterprise & PubSec landscape.
+\n\nToday, Ve is a Senior Solution Engineer (Software — Cloud & AI) at Microsoft, embedded in GitHub, where he serves as National Technical Lead for AI developer adoption, AppDevSecOps, and AI & Agent Security across 100+ enterprise upper majors and public sector accounts across Canada — including Constellation Software's portfolio of 1,900+ companies. Recognized with [Microsoft's FY26 Q4 Americas Living Our Culture Award for developer enablement at scale](https://lnkd.in/p/gtzkBmVP), he also founded GitHub Copilot Dev Days Canada across 8+ major cities in Canada 🍁, helping organizations adopt GitHub Copilot, Microsoft Foundry, and secure Agentic DevOps at scale.
 `,
     avatarUrl: '/me.jpeg',
     skills: [
+        'Agentic SDLC',
+        'GitHub Copilot',
+        'Spec-Driven Development (SDD)',
+        'GitHub Actions',
+        'GitHub Agentic Workflows',
+        'Azure',
+        'Microsoft Foundry',
+        'Foundry Agent Service',
+        'Microsoft Agent Framework',
+        'Multi-Agent Orchestration',
+        'GitHub Advanced Security (GHAS)',
+        'AppDevSecOps',
+        'AI Red Teaming (PyRIT)',
+        'Shift-Left SDLC',
+        'Shadow AI Governance',
+        'Agentic Security Harnesses',
+        'Technical Pre-Sales',
+        'Executive Briefings',
+        'Proof-of-Concept (PoC)',
         'System Architecture',
         'Organizational Culture',
         'Strategy',
@@ -31,7 +49,6 @@ export const DATA = {
         'Agile Methodologies',
         'Technical Problem Solving',
         'Machine Learning',
-        'Cloud Technologies',
         'DevOps',
         'FinOps',
         'React',
@@ -49,7 +66,6 @@ export const DATA = {
         'oh my zsh',
         'Bun.sh',
         'Terraform',
-        'FinOps',
         'GCP',
         'Vertex AI',
         'Cloud Run',
@@ -105,25 +121,45 @@ export const DATA = {
         {
             company: 'Microsoft',
             href: 'https://azure.microsoft.com/en-us/solutions/devops',
-            badges: [],
+            badges: ['Cloud & AI', 'Embedded in GitHub'],
             location: 'Vancouver, British Columbia, Canada',
-            title: 'Solution Engineer - Cloud & AI - Dev Tools',
+            title: 'Senior Solution Engineer - Software',
             logoUrl: '/logos/microsoft_logo_small.jpg',
             start: 'November 2025',
             end: 'Present',
-            description: `Driving GitHub Copilot & Agentic DevOps adoption at scale across Canada's enterprise landscape.
+            roles: [
+                {
+                    title: 'Senior Solution Engineer - Software',
+                    badges: ['Promoted'],
+                    period: 'December 2026 - Present',
+                    description: `Promoted to Senior Solution Engineer after 1 year — expanding national technical leadership across AI Security, AppDevSecOps, Microsoft Foundry, and GitHub R&D collaboration.
 
-- Managing 200+ Enterprise accounts nationally across public sector, energy, healthcare, and technology — executing both bottoms-up developer enablement and top-down executive alignment motions.
+- Partnered with Microsoft Canada's National Security Officer & Field Security Specialists to deploy Codename MDASH (multi-model agentic security harness) and GitHub Advanced Security (GHAS) across Alberta, BC, and Saskatchewan — leading CISO briefings, nominations, and onboarding for major provincial governments and regulated enterprises.
 
-- Drove executive buy-in at Constellation Software (CSI.TO) for GitHub Copilot, leading to rollout across 100+ portfolio companies and reaching thousands of developers.
+- Architected and demoed CI/CD AI Red Teaming pipelines combining PyRIT workflows and an isolated agent-swarm pentesting harness using open-weight (Abliterated) models to test preview applications for adversarial and AppSec weaknesses.
+
+- Advised CISOs, CIOs, and engineering leaders on Agentic-era security architecture, shift-left SDLC controls, and Shadow AI governance.
+
+- Led technical engagements and built POCs for commercial and government AI labs, translating agentic SDLC and AI-native development scenarios into Azure and Microsoft Foundry workloads spanning Azure, Azure databases, Foundry agents, and GitHub Copilot consumption.
+
+- Synthesized strategic enterprise feedback and collaborated directly with GitHub Next, GitHub's Head of R&D, and product leadership for GitHub Copilot App and VS Code — communicating customer workflow requirements and adoption barriers.`
+                },
+                {
+                    title: 'Solution Engineer - Software',
+                    period: 'November 2025 - November 2026',
+                    description: `Driving GitHub Copilot & Agentic DevOps adoption at scale across Canada's enterprise & public sector landscape.
+
+- National Technical Lead for AI developer adoption & AppDevSecOps motions across 100+ enterprise upper majors accounts spanning public sector, energy, healthcare, financial services, and digital natives — including Constellation Software's portfolio (1,900+ companies), leading to 29x growth and earning a FY26 Q4 Americas Living Our Culture Award.
+
+- Helped drive Canada's largest GitHub Copilot motions, contributing to FY26 results that exceeded the national dev platform target and landed at 156% of target.
 
 - Founded and scaled GitHub Copilot Dev Days Canada — a national developer community event series across 8+ cities including Vancouver, Toronto, Calgary, and Edmonton, directly seeding pipeline and accelerating seat adoption city-by-city.
 
-- Added to the GitHub organization, serving as a key bridge between Microsoft and GitHub field teams across Canada — coordinating joint customer engagements, aligning on product roadmaps, and accelerating enterprise adoption of GitHub Copilot, GitHub Enterprise, and GitHub Advanced Security.
+- Embedded in the GitHub organization, serving as a key bridge between Microsoft and GitHub field teams across Canada — coordinating joint customer engagements, aligning on product roadmaps, and accelerating enterprise adoption of GitHub Copilot, GitHub Enterprise, and GitHub Advanced Security.
 
-- Shaping GitHub Copilot adoption across Canada's public sector — unblocking governance, security, and compliance barriers in risk-sensitive environments spanning multiple large provincial and municipal, and federal organizations.
-
-- Recognized internally as a go-to expert for agentic development patterns, GitHub Copilot advanced usage & governance, and developer experience strategy.`
+- Delivered Microsoft Executive Briefing Center (EBC) sessions (4.67/5 feedback) and shaped GitHub Copilot adoption across Canada's public sector — unblocking governance, security, and compliance barriers across federal, provincial, and municipal organizations.`
+                }
+            ]
         },
         {
             company: 'YGG - Yield Guild Games',
@@ -137,6 +173,8 @@ export const DATA = {
             description: ` Led and managed a team of 20 engineers within a 100 person org.
             
             - Oversaw technical strategy for the world's first and largest Web3 gaming DAO. Backed by a16z, Polygon Labs, Bitkraft Ventures amassing a ~$70M USD Treasury.
+            
+            - Directed end-to-end security hardening for the flagship Web3 product following a 163-page third-party penetration test — built automated security-remediation agents to resolve findings and shipped with zero security incidents at launch or post-launch.
             
             - Increased developer throughput by 2.5x by integrating, Gemini Code Assist and using custom AI IDE rules improving automated code review & velocity.
             
@@ -179,7 +217,7 @@ export const DATA = {
         {
             company: 'Adauris',
             href: 'https://adauris.ai',
-            badges: [],
+            badges: ['Acquired'],
             location: 'Vancouver, British Columbia',
             title: 'Chief Technology Officer & Co-Founder',
             logoUrl: '/logos/adauris_logo_black.jpeg',
@@ -1297,9 +1335,19 @@ export const DATA = {
     ],
     thoughtLeadership: [
         {
+            title: 'FY26 Q4 Americas Living Our Culture Award',
+            description:
+                "Recognized by Microsoft with the FY26 Q4 Americas Living Our Culture Award for driving developer enablement at scale across Canada's enterprise and developer ecosystem."
+        },
+        {
+            title: 'Microsoft Executive Briefing Center (EBC) Speaker',
+            description:
+                'Executive technical speaker at the Microsoft EBC with a 4.67/5 feedback rating, advising C-suite and engineering leaders on agentic software engineering and AI security.'
+        },
+        {
             title: 'Frequent speaker & panelist',
             description:
-                'Presented at 40+ tech events, including Google I/O, Collision Conf, and Google Developer Fests, addressing developer and leadership audiences.'
+                'Presented at 65+ tech events, including Google I/O, Collision Conf, Microsoft EBCs, and Google Developer Fests, addressing developer and leadership audiences.'
         },
         {
             title: 'AI Policy Recommendations',
@@ -1311,8 +1359,8 @@ export const DATA = {
             description: 'Co-hosted workshops with Google For Startups for 55 Seed-Series A+ CEOs & CTOs.'
         },
         {
-            title: 'Google DeepMind Gemini Program',
-            description: 'Provided technical feedback to shape product development and AI safety of GDM models.'
+            title: '2025 Google DeepMind Gemini Product Council',
+            description: 'Provided technical feedback to shape product development and AI safety of Google DeepMind models.'
         }
     ]
 } as const;

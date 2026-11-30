@@ -60,21 +60,25 @@ export default function Page() {
                     <BlurFade delay={BLUR_FADE_DELAY * 5}>
                         <h2 className="text-xl font-bold">Experience</h2>
                     </BlurFade>
-                    {DATA.experience.map((experience, id) => (
-                        <BlurFade key={experience.company} delay={BLUR_FADE_DELAY * 6 + id * 0.05}>
-                            <ResumeCard
-                                key={experience.company}
-                                logoUrl={experience.logoUrl}
-                                altText={experience.company}
-                                title={experience.company}
-                                subtitle={experience.title}
-                                href={experience.href}
-                                badges={experience.badges}
-                                period={`${experience.start} - ${experience.end ?? 'Present'}`}
-                                description={experience.description}
-                            />
-                        </BlurFade>
-                    ))}
+                    {DATA.experience.map((experience, id) => {
+                        const experienceKey = `${experience.company}-${experience.title}-${experience.start}`;
+                        return (
+                            <BlurFade key={experienceKey} delay={BLUR_FADE_DELAY * 6 + id * 0.05}>
+                                <ResumeCard
+                                    key={experienceKey}
+                                    logoUrl={experience.logoUrl}
+                                    altText={experience.company}
+                                    title={experience.company}
+                                    subtitle={experience.title}
+                                    href={experience.href}
+                                    badges={experience.badges}
+                                    period={`${experience.start} - ${experience.end ?? 'Present'}`}
+                                    description={'description' in experience ? experience.description : undefined}
+                                    roles={'roles' in experience ? experience.roles : undefined}
+                                />
+                            </BlurFade>
+                        );
+                    })}
                 </div>
             </section>
             <section id="education">
